@@ -1,9 +1,0 @@
-new_tab dotrc
-cd ~/dotrc/
-launch nvim README.md
-launch zsh
-
-new_tab wiki
-cd ~/data/prog/vitwiki/
-launch nvim -c VimwikiIndex
-launch zsh
