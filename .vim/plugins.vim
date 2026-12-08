@@ -106,6 +106,19 @@ require'nvim-tree'.setup {
 		vim.keymap.set('n', 'P', function() vim.cmd('normal! gg') end, opts)
 		vim.keymap.set('n', 'i', api.node.open.horizontal, opts)
 		vim.keymap.set('n', 's', api.node.open.vertical, opts)
+		vim.keymap.set('n', 't', api.node.open.tab, opts)
+		local saved_width
+		vim.keymap.set('n', 'A', function()
+			if saved_width then
+				vim.api.nvim_win_set_width(0, saved_width)
+				saved_width = nil
+			else
+				saved_width = vim.api.nvim_win_get_width(0)
+				vim.cmd('vertical resize ' .. vim.o.columns)
+			end
+		end, opts)
+		vim.keymap.set('n', '<C-j>', api.node.navigate.sibling.next, opts)
+		vim.keymap.set('n', '<C-k>', api.node.navigate.sibling.prev, opts)
 	end,
 }
 EOF
