@@ -258,7 +258,7 @@ zstyle ':completion:*:complete:tab:*' file-patterns '*(/)'
 source $HOME/.zsh-custom/themes/tasuki.zsh-theme
 
 ## plugins
-function maybe_source { [ -f "$1" ] && source "$1" }
+function maybe_source { if [ -f "$1" ]; then source "$1"; fi }
 
 maybe_source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 maybe_source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
