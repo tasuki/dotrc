@@ -61,7 +61,9 @@ gsettings set org.gnome.desktop.wm.preferences titlebar-font "Recursive Sans Cas
 gsettings set org.gnome.nautilus.preferences click-policy "single"
 
 gsettings set org.gnome.settings-daemon.plugins.color night-light-enabled true
-gsettings set org.gnome.settings-daemon.plugins.color night-light-temperature 2500
+gsettings set org.gnome.settings-daemon.plugins.color night-light-last-coordinates '(49.2, 16.6)'
+gsettings set org.gnome.settings-daemon.plugins.color night-light-schedule-automatic true
+gsettings set org.gnome.settings-daemon.plugins.color night-light-temperature 3000
 gsettings set org.gnome.settings-daemon.plugins.power idle-brightness 100
 gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-type "nothing"
 
@@ -70,6 +72,7 @@ gsettings set org.gnome.shell.world-clocks locations "$CLOCKS"
 gsettings set org.gnome.shell.window-switcher current-workspace-only true
 
 gsettings set org.gnome.system.locale region 'en_DK.UTF-8' # oh the sanity
+# gsettings set org.gnome.system.location enabled false # don't move me
 
 # Gnome Terminal; an amazing amount of effort considering I don't even use it...
 hex_to_rgb() { printf "rgb(%d,%d,%d)\n" 0x${1:1:1}${1:1:1} 0x${1:2:1}${1:2:1} 0x${1:3:1}${1:3:1}; }
