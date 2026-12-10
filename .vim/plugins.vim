@@ -68,7 +68,7 @@ function! FzfRg(query, extra_flags, bang)
 endfunction
 
 nmap <Leader><Enter> :GFiles<CR>
-nmap <Leader>. :Files<CR>
+nmap <Leader>. :call fzf#vim#files('', {'source': $FZF_ALL_COMMAND})<CR>
 nmap <Leader>r :call FzfRg('', '', 0)<CR>
 nmap <Leader>g :call FzfRg('', '--hidden', 0)<CR>
 nmap <Leader>/ :call FzfRg(expand('<cword>'), '--hidden', 0)<CR>

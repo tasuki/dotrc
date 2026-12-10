@@ -65,9 +65,11 @@ bindkey -M vicmd 'v' edit-command-line
 # fzf
 if command -v fd > /dev/null; then
 	export FZF_DEFAULT_COMMAND='fd --type f --hidden'
+	export FZF_ALL_COMMAND='fd --type f --hidden --no-ignore'
 	export FZF_ALT_C_COMMAND='fd --type d --hidden'
 else
 	export FZF_DEFAULT_COMMAND='find -type f'
+	export FZF_ALL_COMMAND='find -type f'
 	export FZF_ALT_C_COMMAND='find -type d'
 fi
 if command -v bat > /dev/null; then
