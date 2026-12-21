@@ -231,7 +231,7 @@ pi-dev() {
 pi-danger() {
 	local project image
 	project="$(basename "$PWD")"
-	pi --tui-mode regular --use-theme solar --session-dir "$HOME/.pi/agent/sessions/$project" "$@"
+	pi --session-dir "$HOME/.pi/agent/sessions/$project" "$@"
 }
 
 # programming

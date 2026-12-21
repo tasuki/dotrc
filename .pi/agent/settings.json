@@ -1,0 +1,13 @@
+{
+  "theme": "solar",
+  "tuiMode": "regular",
+  "lastChangelogVersion": "9000.0.0",
+  "defaultProvider": "openai-codex",
+  "defaultThinkingLevel": "medium",
+  "defaultModel": "gpt-6.2-sol",
+  "enabledModels": [
+    "openai-codex/gpt-6.1-sol",
+    "openai-codex/gpt-6.2-sol",
+    "openai-codex/gpt-6.3-astra"
+  ]
+}
